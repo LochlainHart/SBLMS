@@ -1,0 +1,663 @@
+{
+ "units": "px at 1x; PNGs are exported at 2x, so halve PNG pixel sizes or use the SVGs",
+ "parts": {
+  "torso": {
+   "width": 378,
+   "height": 488,
+   "pivot_in_file": [
+    189,
+    458
+   ],
+   "parent": "root",
+   "joint_in_parent": [
+    0,
+    0
+   ]
+  },
+  "shorts": {
+   "width": 274,
+   "height": 226,
+   "pivot_in_file": [
+    137,
+    43
+   ],
+   "parent": "root",
+   "joint_in_parent": [
+    0,
+    0
+   ]
+  },
+  "head": {
+   "width": 300,
+   "height": 314,
+   "pivot_in_file": [
+    150,
+    307
+   ],
+   "parent": "torso",
+   "joint_in_parent": [
+    0,
+    -428
+   ]
+  },
+  "upper_arm_l": {
+   "width": 143,
+   "height": 294,
+   "pivot_in_file": [
+    84,
+    65
+   ],
+   "parent": "torso",
+   "joint_in_parent": [
+    -158,
+    -318
+   ]
+  },
+  "upper_arm_r": {
+   "width": 143,
+   "height": 294,
+   "pivot_in_file": [
+    59,
+    65
+   ],
+   "parent": "torso",
+   "joint_in_parent": [
+    158,
+    -318
+   ]
+  },
+  "forearm_l": {
+   "width": 119,
+   "height": 249,
+   "pivot_in_file": [
+    61,
+    55
+   ],
+   "parent": "upper_arm_l",
+   "joint_in_parent": [
+    0,
+    182
+   ]
+  },
+  "forearm_r": {
+   "width": 119,
+   "height": 249,
+   "pivot_in_file": [
+    58,
+    55
+   ],
+   "parent": "upper_arm_r",
+   "joint_in_parent": [
+    0,
+    182
+   ]
+  },
+  "thigh_l": {
+   "width": 148,
+   "height": 298,
+   "pivot_in_file": [
+    79,
+    33
+   ],
+   "parent": "root",
+   "joint_in_parent": [
+    -56,
+    30
+   ]
+  },
+  "thigh_r": {
+   "width": 148,
+   "height": 298,
+   "pivot_in_file": [
+    69,
+    33
+   ],
+   "parent": "root",
+   "joint_in_parent": [
+    56,
+    30
+   ]
+  },
+  "shin_l": {
+   "width": 128,
+   "height": 251,
+   "pivot_in_file": [
+    67,
+    58
+   ],
+   "parent": "thigh_l",
+   "joint_in_parent": [
+    0,
+    214
+   ]
+  },
+  "shin_r": {
+   "width": 128,
+   "height": 251,
+   "pivot_in_file": [
+    61,
+    58
+   ],
+   "parent": "thigh_r",
+   "joint_in_parent": [
+    0,
+    214
+   ]
+  },
+  "shoe_l": {
+   "width": 176,
+   "height": 108,
+   "pivot_in_file": [
+    109,
+    35
+   ],
+   "parent": "shin_l",
+   "joint_in_parent": [
+    0,
+    176
+   ]
+  },
+  "shoe_r": {
+   "width": 176,
+   "height": 108,
+   "pivot_in_file": [
+    67,
+    35
+   ],
+   "parent": "shin_r",
+   "joint_in_parent": [
+    0,
+    176
+   ]
+  },
+  "hand_fist_l": {
+   "width": 112,
+   "height": 116,
+   "pivot_in_file": [
+    55,
+    21
+   ],
+   "parent": "forearm_l",
+   "joint_in_parent": [
+    0,
+    152
+   ]
+  },
+  "hand_fist_r": {
+   "width": 112,
+   "height": 116,
+   "pivot_in_file": [
+    57,
+    21
+   ],
+   "parent": "forearm_r",
+   "joint_in_parent": [
+    0,
+    152
+   ]
+  },
+  "hand_open_l": {
+   "width": 131,
+   "height": 145,
+   "pivot_in_file": [
+    53,
+    21
+   ],
+   "parent": "forearm_l",
+   "joint_in_parent": [
+    0,
+    152
+   ]
+  },
+  "hand_open_r": {
+   "width": 131,
+   "height": 145,
+   "pivot_in_file": [
+    78,
+    21
+   ],
+   "parent": "forearm_r",
+   "joint_in_parent": [
+    0,
+    152
+   ]
+  },
+  "hand_point_l": {
+   "width": 112,
+   "height": 191,
+   "pivot_in_file": [
+    55,
+    21
+   ],
+   "parent": "forearm_l",
+   "joint_in_parent": [
+    0,
+    152
+   ]
+  },
+  "hand_point_r": {
+   "width": 112,
+   "height": 191,
+   "pivot_in_file": [
+    57,
+    21
+   ],
+   "parent": "forearm_r",
+   "joint_in_parent": [
+    0,
+    152
+   ]
+  },
+  "face_confident": {
+   "width": 300,
+   "height": 314,
+   "pivot_in_file": [
+    150,
+    307
+   ],
+   "note": "same size and pivot as head; stack exactly on top of head",
+   "parent": "torso",
+   "joint_in_parent": [
+    0,
+    -428
+   ]
+  },
+  "face_excited": {
+   "width": 300,
+   "height": 314,
+   "pivot_in_file": [
+    150,
+    307
+   ],
+   "note": "same size and pivot as head; stack exactly on top of head",
+   "parent": "torso",
+   "joint_in_parent": [
+    0,
+    -428
+   ]
+  },
+  "face_surprised": {
+   "width": 300,
+   "height": 314,
+   "pivot_in_file": [
+    150,
+    307
+   ],
+   "note": "same size and pivot as head; stack exactly on top of head",
+   "parent": "torso",
+   "joint_in_parent": [
+    0,
+    -428
+   ]
+  },
+  "face_curious": {
+   "width": 300,
+   "height": 314,
+   "pivot_in_file": [
+    150,
+    307
+   ],
+   "note": "same size and pivot as head; stack exactly on top of head",
+   "parent": "torso",
+   "joint_in_parent": [
+    0,
+    -428
+   ]
+  },
+  "face_confused": {
+   "width": 300,
+   "height": 314,
+   "pivot_in_file": [
+    150,
+    307
+   ],
+   "note": "same size and pivot as head; stack exactly on top of head",
+   "parent": "torso",
+   "joint_in_parent": [
+    0,
+    -428
+   ]
+  },
+  "face_worried": {
+   "width": 300,
+   "height": 314,
+   "pivot_in_file": [
+    150,
+    307
+   ],
+   "note": "same size and pivot as head; stack exactly on top of head",
+   "parent": "torso",
+   "joint_in_parent": [
+    0,
+    -428
+   ]
+  },
+  "face_exhausted": {
+   "width": 300,
+   "height": 314,
+   "pivot_in_file": [
+    150,
+    307
+   ],
+   "note": "same size and pivot as head; stack exactly on top of head",
+   "parent": "torso",
+   "joint_in_parent": [
+    0,
+    -428
+   ]
+  },
+  "idle_confident": {
+   "width": 518,
+   "height": 1227,
+   "pivot_in_file": [
+    259,
+    735
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "hold_shake_up": {
+   "width": 850,
+   "height": 1499,
+   "pivot_in_file": [
+    304,
+    1007
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "drinking": {
+   "width": 686,
+   "height": 1223,
+   "pivot_in_file": [
+    315,
+    731
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "worried_reach": {
+   "width": 947,
+   "height": 1237,
+   "pivot_in_file": [
+    317,
+    732
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "point_at_belly": {
+   "width": 541,
+   "height": 1229,
+   "pivot_in_file": [
+    266,
+    735
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "surprised": {
+   "width": 914,
+   "height": 1226,
+   "pivot_in_file": [
+    457,
+    735
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "wave": {
+   "width": 717,
+   "height": 1228,
+   "pivot_in_file": [
+    461,
+    734
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "confused": {
+   "width": 684,
+   "height": 1227,
+   "pivot_in_file": [
+    267,
+    734
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "curl": {
+   "width": 509,
+   "height": 1229,
+   "pivot_in_file": [
+    259,
+    735
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "double_flex": {
+   "width": 784,
+   "height": 1226,
+   "pivot_in_file": [
+    392,
+    735
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  },
+  "exhausted": {
+   "width": 507,
+   "height": 1234,
+   "pivot_in_file": [
+    264,
+    733
+   ],
+   "note": "pre-assembled full-body pose; pivot = hip centre",
+   "kind": "pose"
+  }
+ },
+ "props": {
+  "shake_back": {
+   "width": 310,
+   "height": 488,
+   "pivot_in_file": [
+    155,
+    463
+   ],
+   "note": "bottom-centre pivot; layer order back, liquid, front"
+  },
+  "shake_liquid": {
+   "width": 310,
+   "height": 488,
+   "pivot_in_file": [
+    155,
+    463
+   ],
+   "note": "scaleY from the pivot to show the level dropping"
+  },
+  "shake_front": {
+   "width": 310,
+   "height": 488,
+   "pivot_in_file": [
+    155,
+    463
+   ],
+   "note": "navy label band holds the yellow gram counter"
+  },
+  "trash_can": {
+   "width": 286,
+   "height": 336,
+   "pivot_in_file": [
+    143,
+    313
+   ],
+   "note": "pivot bottom centre; lid sits at (0,-300)"
+  },
+  "trash_lid": {
+   "width": 326,
+   "height": 99,
+   "pivot_in_file": [
+    163,
+    86
+   ],
+   "note": "pivot is the lid's bottom centre; place at can (0,-300)"
+  },
+  "amino_yellow": {
+   "width": 84,
+   "height": 84,
+   "pivot_in_file": [
+    42,
+    42
+   ],
+   "note": "one amino acid; pivot centre"
+  },
+  "amino_coral": {
+   "width": 84,
+   "height": 84,
+   "pivot_in_file": [
+    42,
+    42
+   ],
+   "note": "one amino acid; pivot centre"
+  },
+  "amino_teal": {
+   "width": 84,
+   "height": 84,
+   "pivot_in_file": [
+    42,
+    42
+   ],
+   "note": "one amino acid; pivot centre"
+  },
+  "amino_green": {
+   "width": 84,
+   "height": 84,
+   "pivot_in_file": [
+    42,
+    42
+   ],
+   "note": "one amino acid; pivot centre"
+  },
+  "protein_chain": {
+   "width": 574,
+   "height": 124,
+   "pivot_in_file": [
+    287,
+    72
+   ],
+   "note": "whole protein before digestion; pivot centre"
+  },
+  "fiber_single": {
+   "width": 480,
+   "height": 90,
+   "pivot_in_file": [
+    240,
+    45
+   ]
+  },
+  "fiber_bundle": {
+   "width": 510,
+   "height": 226,
+   "pivot_in_file": [
+    255,
+    113
+   ]
+  },
+  "magnifier_ring": {
+   "width": 448,
+   "height": 448,
+   "pivot_in_file": [
+    224,
+    224
+   ],
+   "note": "transparent centre, inner radius 189"
+  },
+  "blood_vessel": {
+   "width": 964,
+   "height": 204,
+   "pivot_in_file": [
+    482,
+    102
+   ]
+  },
+  "stomach": {
+   "width": 384,
+   "height": 366,
+   "pivot_in_file": [
+    213,
+    183
+   ]
+  },
+  "clock_face": {
+   "width": 186,
+   "height": 186,
+   "pivot_in_file": [
+    93,
+    93
+   ]
+  },
+  "clock_hand": {
+   "width": 26,
+   "height": 90,
+   "pivot_in_file": [
+    13,
+    69
+   ],
+   "note": "rotate around pivot; place on clock_face pivot"
+  },
+  "dumbbell": {
+   "width": 242,
+   "height": 148,
+   "pivot_in_file": [
+    121,
+    74
+   ]
+  },
+  "plate_rack": {
+   "width": 370,
+   "height": 255,
+   "pivot_in_file": [
+    185,
+    240
+   ],
+   "note": "pivot bottom centre, sits on floor"
+  },
+  "background_gym": {
+   "width": 1080,
+   "height": 1920,
+   "pivot_in_file": [
+    0,
+    0
+   ],
+   "note": "full 1080x1920 frame, floor line at y=1600"
+  },
+  "sweat_drop": {
+   "width": 46,
+   "height": 65,
+   "pivot_in_file": [
+    -86,
+    209
+   ]
+  }
+ },
+ "draw_order": [
+  "shoe_l",
+  "shoe_r",
+  "shin_l",
+  "shin_r",
+  "thigh_l",
+  "thigh_r",
+  "torso",
+  "shorts",
+  "head",
+  "face",
+  "hand_l",
+  "forearm_l",
+  "upper_arm_l",
+  "hand_r",
+  "forearm_r",
+  "upper_arm_r"
+ ],
+ "note": "Nest each part inside its parent: position its pivot at joint_in_parent (parent's local coords), set transform-origin to pivot_in_file and rotate. Swap hand_fist/open/point and face_* files freely; they share pivots. Root = hip centre. Character stands ~1190 px tall at 1x (head top -713, soles +476)."
+}
